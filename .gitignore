@@ -1,134 +1,64 @@
-# ==============================================================================
-# PROPRIETARY / PROJECT SPECIFIC
-# ==============================================================================
-# Sensitive credentials and local secrets
-.env
-.env.local
-.env.*.local
-secrets.dev.json
-credentials/gdrive.json
-*local_env
-
-# Custom project binaries or markers
-*.code
-*.bin
-*.exe
-
-# ==============================================================================
-# PYTHON (Industry Standard)
-# ==============================================================================
-# Byte-compiled / optimized / DLL files
+# ---- Python ----
 __pycache__/
 *.py[cod]
 *$py.class
-
-# C extensions
 *.so
-
-# Distribution / packaging
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-share/python-wheels/
 *.egg-info/
-.installed.cfg
 *.egg
-MANIFEST
-
-# Unit test / coverage reports
-htmlcov/
-.tox/
-.noseresults
-.pytest_cache/
-pytest_cache/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.py,cover
-.hypothesis/
-
-# Virtual Environments
-venv/
-.venv/
-ENV/
-env.bak/
-venv.bak/
-
-# Django specific
-local_settings.py
-db.sqlite3
-db.sqlite3-journal
-media/
-
-# Flask specific
-instance/
-.webassets-cache
-
-# ==============================================================================
-# REACT / NODE.JS (Industry Standard)
-# ==============================================================================
-# Dependencies
-node_modules/
-jspm_packages/
-
-# Production builds
 dist/
 build/
-out/
-.next/
-.nuxt/
+*.whl
+pip-wheel-metadata/
 
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-lerna-debug.log*
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
 
-# Misc / Tooling
-.eslintcache
-.stylelintcache
-.node_repl_history
-.cache/
-.nyc_output
-.parcel-cache
-.vfm-cache
+# ---- Environment variables ----
+.env
+.env.local
+.env.*.local
 
-# ==============================================================================
-# IDE / EDITORS / OS
-# ==============================================================================
-# Standard IDEs
+# ---- Databases ----
+*.db
+*.sqlite3
+
+# ---- IDE / Editors ----
 .idea/
+.vscode/
 *.swp
 *.swo
 *~
-*.sublime-project
-*.sublime-workspace
+.project
+.classpath
+.settings/
 
-# Operating System specific
+# ---- OS files ----
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
+desktop.ini
 
-# App Specific
-cloudhub.db*
-cache/
-.github/ (Only uncomment if you want to ignore CI/CD workflows/instructions)
+# ---- Testing ----
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# ---- Terraform ----
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# ---- Node (pre-commit, docs tooling) ----
+node_modules/
+
+# ---- Misc ----
+*.log
+*.bak
+*.tmp
